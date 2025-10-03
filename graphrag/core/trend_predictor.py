@@ -302,8 +302,7 @@ if __name__ == '__main__':
         "lifecycle_stage": "PEAKING"
     }
 
-    logger.info(f"
---- Mock Trend Data from Detector for '{mock_trend_from_detector['cluster_id_proxy']}' ---")
+    logger.info(f"--- Mock Trend Data from Detector for '{mock_trend_from_detector['cluster_id_proxy']}' ---")
     # import json # Not strictly needed for this print format
     # logger.info(json.dumps(mock_trend_from_detector, indent=2, default=str))
 
@@ -311,8 +310,7 @@ if __name__ == '__main__':
     # Perform full prediction
     final_prediction = predictor.predict_full_trend_trajectory(mock_trend_from_detector)
 
-    logger.info(f"
---- Full Prediction Output for '{final_prediction['trend_id']}' ---")
+    logger.info(f"--- Full Prediction Output for '{final_prediction['trend_id']}' ---")
     logger.info(f"  Trend ID: {final_prediction['trend_id']}")
     logger.info(f"  Current Velocity (from Detector): {final_prediction['current_velocity_from_detector']}")
     logger.info(f"  Time Series Prediction (raw): {final_prediction['time_series_prediction']}")
@@ -344,11 +342,9 @@ if __name__ == '__main__':
         "confidence_score": 0.70,
         "lifecycle_stage": "DECLINING"
     }
-    logger.info(f"
---- Mock Trend Data from Detector for '{mock_declining_trend['cluster_id_proxy']}' ---")
+    logger.info(f"--- Mock Trend Data from Detector for '{mock_declining_trend['cluster_id_proxy']}' ---")
     final_declining_prediction = predictor.predict_full_trend_trajectory(mock_declining_trend)
-    logger.info(f"
---- Full Prediction Output for '{final_declining_prediction['trend_id']}' ---")
+    logger.info(f"--- Full Prediction Output for '{final_declining_prediction['trend_id']}' ---")
     logger.info(f"  Trend ID: {final_declining_prediction['trend_id']}")
     logger.info(f"  Creator Influenced Prediction: {final_declining_prediction['creator_influenced_prediction']}")
     logger.info(f"  Viral Coefficient: {final_declining_prediction['viral_coefficient']:.2f}")
@@ -358,5 +354,4 @@ if __name__ == '__main__':
         logger.info("  Early Warning Level: None")
     logger.info(f"  Original Trend Summary: {final_declining_prediction['original_trend_data_summary']}")
 
-    logger.info("
-TrendPredictor standalone example finished.")
+    logger.info("TrendPredictor standalone example finished.")
